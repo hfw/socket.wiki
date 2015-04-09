@@ -1,5 +1,5 @@
 v1.2
- - [Detect and remove closed sockets in the Reactor](https://github.com/php-helix/socket/issues/10)
+ - [Detect and remove closed sockets during Reactor->react()](https://github.com/php-helix/socket/issues/10)
  - [Split up Reactor->react() into different concerns](https://github.com/php-helix/socket/issues/9)
 
 v1.1
