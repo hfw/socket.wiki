@@ -1,6 +1,7 @@
 v1.2
- - [Detect and remove closed sockets during Reactor->react()](https://github.com/php-helix/socket/issues/10)
- - [Split up Reactor->react() into different concerns](https://github.com/php-helix/socket/issues/9)
+ - [Events](https://github.com/php-helix/event) added: `close`, `shutdown`, `accept`
+ - Reactor automatically removes closed sockets.
+ - Reactor can select / be polled without invoking callbacks.
 
 v1.1
  - [Add Socket->getDomain()](https://github.com/php-helix/socket/issues/5)
