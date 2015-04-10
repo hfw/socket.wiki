@@ -1,6 +1,12 @@
-`v1.x` is for PHP 5.4
+v1.x
+ - PHP 5.4
+ - [Events](https://github.com/php-helix/event)
 
-`v2.x` will be for PHP >= 5.5 < 7.0
-- `sendmsg()` and `recvmsg()` support is planned. This is a PHP 5.5 feature.
+v2.x
+ - PHP >= 5.5 < 7.0
+ - Interface and event cleanup
+ - `sendmsg()` and `recvmsg()`
 
-`v3.x` will be for PHP 7.0. Planning is speculative at this point.
+v3.x
+ - PHP 7
+ - Planning is speculative at this point.
