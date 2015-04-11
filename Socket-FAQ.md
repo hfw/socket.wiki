@@ -1,6 +1,6 @@
 These are some common questions I find on the web regarding sockets.
 
-1. How can I tell if a socket connection is alive / still connected?
+##How can I tell if a socket connection is alive / still connected?
 
 The short answer for this is: You can't. Push data down the wire and anticipate an error at any point.
 
@@ -8,8 +8,8 @@ The long answer is: Luckily the out-of-band channel can be used to test connecti
 
 **In general: Always assume your next send/receive might fail.**
 
-2. Should I use datagrams for Unix sockets?
+##Should I use datagrams for Unix sockets?
 
 Maybe! For very short messages, yes. Unix sockets always arrive in the order they were sent. For datagrams, only one `recv()` is needed per `send()`. `StreamClient::createPair()` uses `SOCK_STREAM` and has `readUntil()` which will do a `recv()` loop for you using a supplied callback, but there is nothing stopping you from using a `DatagramServer` and `DatagramClient` with `AF_UNIX`.
 
-**In general: no.**
+**In general: No. IPC needs more room to send meaningful data, such as records and logging info.**
