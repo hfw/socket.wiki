@@ -10,6 +10,6 @@ The long answer is: Luckily the out-of-band channel can be used to test connecti
 
 ##Should I use datagrams for Unix sockets?
 
-Maybe! For very short messages, yes. Unix sockets always arrive in the order they were sent. For datagrams, only one `recv()` is needed per `send()`. `StreamClient::createPair()` uses `SOCK_STREAM` and has `readUntil()` which will do a `recv()` loop for you using a supplied callback, but there is nothing stopping you from using a `DatagramServer` and `DatagramClient` with `AF_UNIX`.
+Maybe! For very short messages, yes. Unix socket data always arrives in the order it was sent. For datagrams, only one `recv()` is needed per `send()`. `StreamClient::createPair()` uses `SOCK_STREAM` and has `readUntil()` which will do a `recv()` loop for you using a supplied callback, but there is nothing stopping you from using a `DatagramServer` and `DatagramClient` with `AF_UNIX`.
 
 **In general: No. IPC needs more room to send meaningful, variable-length data.**
