@@ -1,2 +1,3 @@
 - [Roadmap](Roadmap)
 - [Changelog](Changelog)
+- [Socket FAQ](Socket FAQ)
