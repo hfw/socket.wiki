@@ -5,6 +5,7 @@ v1.x
 v2.x
  - PHP 5.4
  - Interface cleanup, breaking changes.
+ - [Stream Interface](https://github.com/php-helix/stream)
 
 v3.x
  - PHP >= 5.5 < 7.0
