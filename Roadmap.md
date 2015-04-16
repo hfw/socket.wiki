@@ -4,6 +4,7 @@ v1.x
 
 v2.x
  - PHP 5.4
+ - v1.x development halt
  - Interface cleanup, breaking changes.
  - [Stream Interface](https://github.com/php-helix/stream)
 
