@@ -3,10 +3,14 @@ v1.x
  - [Events](https://github.com/php-helix/event)
 
 v2.x
- - PHP >= 5.5 < 7.0
- - Interface and event cleanup
- - `sendmsg()` and `recvmsg()`
+ - PHP 5.4
+ - Interface cleanup, breaking changes.
 
 v3.x
+ - PHP >= 5.5 < 7.0
+ - `sendmsg()` and `recvmsg()`
+
+v4.x
  - PHP 7
  - Planning is speculative at this point.
+ - `StreamServer->isListening()` via `SO_ACCEPTCONN`
