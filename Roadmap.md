@@ -9,10 +9,6 @@ v2.x
  - [Stream Interface](https://github.com/php-helix/stream)
 
 v3.x
- - PHP >= 5.5 < 7.0
- - `sendmsg()` and `recvmsg()`
-
-v4.x
  - PHP 7
  - Planning is speculative at this point.
  - `StreamServer->isListening()` via `SO_ACCEPTCONN`
