@@ -1,12 +1,6 @@
-v1.x
- - PHP 5.4
- - [Events](https://github.com/php-helix/event)
-
 v2.x
- - PHP 5.4
- - v1.x development halt
+ - v1.x development halt. Don't use it.
  - Interface cleanup, breaking changes.
- - [Stream Interface](https://github.com/php-helix/stream)
 
 v3.x
  - PHP 7
