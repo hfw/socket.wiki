@@ -5,5 +5,3 @@ v2.x
 v3.x
  - PHP 7
  - Planning is speculative at this point.
- - `StreamServer->isListening()` via `SO_ACCEPTCONN` ?
- - Unhack `getDomain()` via `SO_DOMAIN` ?
